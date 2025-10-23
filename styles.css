@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+
+.navbar-dark .navbar-nav .nav-link,
+.navbar-dark .navbar-brand {
+    font-size: 22px;
+    font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    opacity: 1;
+    color: rgba(255,255,255,1) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+    opacity: 1;
+    color: rgba(255,255,255,1) !important;
+}
+
+/* Большие отступы между пунктами меню */
+.navbar-nav .nav-item {
+    margin: 0 20px; /* Увеличиваем отступы слева и справа */
+}
+
+/* Граница с увеличенными отступами */
+.navbar-nav .nav-item:not(:last-child) {
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    padding-right: 25px; /* Увеличиваем отступ перед границей */
+    margin-right: 15px; /* Дополнительный отступ справа */
+}
+
+/* Увеличиваем внутренние отступы ссылок */
+.navbar-nav .nav-link {
+    padding: 10px 20px !important; /* Большие внутренние отступы */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Убеждаемся, что dropdown всегда виден */
+.navbar-brand.dropdown-toggle {
+    display: block !important;
+}
+
+/* Стили для стрелки */
+.navbar-brand.dropdown-toggle::after {
+    content: " ›";
+    border: none;
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+.navbar-brand.dropdown-toggle.show::after {
+    content: " ↓";
+}
+
+/* Дополнительные стили для красоты */
+.dropdown-menu {
+    background-color: #343a40;
+}
+
+.dropdown-item {
+    color: white;
+    padding: 10px 20px;
+}
+
+.dropdown-item:hover {
+    background-color: #495057;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.hero-section h1 {
+    font-family: 'Karla', sans-serif;
+}
+
+.hero-section .lead {
+    font-size: 1.25rem;
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+/* about */
+.about-section {
+    font-family: 'Karla', sans-serif;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+
+
+/* skills */
+.skills-section {
+    font-family: 'Karla', sans-serif;
+}
+
+.skill-card {
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.bg-purple {
+    background-color: #6f42c1 !important;
+}
+
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+
+
+/* Portfolio */
+.portfolio-section {
+    font-family: 'Karla', sans-serif;
+}
+
+.portfolio-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+.portfolio-image {
+    overflow: hidden;
+}
+
+.portfolio-image img {
+    transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover .portfolio-image img {
+    transform: scale(1.05);
+}
+
+.bg-purple {
+    background-color: #6f42c1 !important;
+}
+
+.mb-4 {
+    font-family: 'Karla', sans-serif;;
+}
+/* Плавная прокрутка для всего сайта */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Отступ для фиксированного навбара при якорных ссылках */
+section {
+    scroll-margin-top: 80px;
+}
+
+
+
+
+
+/* Стили для навбара */
+.navbar {
+    padding: 0.5rem 1rem;
+}
+
+.container-fluid {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto; /* Не растягивается на всю ширину */
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row !important;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    flex-wrap: nowrap;
+}
+
+.navbar-nav .nav-link {
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    color: rgba(255, 255, 255, 0.75) !important;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 0.9rem;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white !important;
+}
+
+.navbar-brand {
+    cursor: pointer;
+    margin-right: 30px; /* Увеличил отступ */
+    white-space: nowrap;
+    text-decoration: none;
+    color: white !important;
+    flex-shrink: 0; /* Чтобы "Главная" не сжималась */
+}
+
+/* Плавная анимация появления */
+.navbar-content {
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+    transform: translateX(-10px);
+}
+
+.navbar-content.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Для мобильных устройств - вертикальное меню */
+@media (max-width: 768px) {
+    .container-fluid {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .navbar-content {
+        width: 100%;
+        margin-top: 10px;
+    }
+    
+    .navbar-nav {
+        flex-direction: column !important;
+        gap: 8px;
+        width: 100%;
+    }
+    
+    .navbar-nav .nav-link {
+        padding: 8px 12px;
+        width: 100%;
+    }
+}
